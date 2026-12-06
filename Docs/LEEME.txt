@@ -1,0 +1,71 @@
+ZOMBIE SURVIVAL CUSCO  -  versión 1.0
+=====================================
+
+Supervivencia en tercera persona en el centro histórico del Cusco, para 1 jugador
+o en cooperativo local con pantalla dividida (2 a 4 jugadores en la misma computadora).
+
+
+CÓMO JUGAR
+----------
+1. Copia la carpeta "Windows" completa donde quieras (no separes sus archivos).
+2. Ejecuta "ZombieSurvivalCusco.exe".
+3. Si Windows avisa de que falta un componente de Visual C++ (por ejemplo
+   VCRUNTIME140.dll), ejecuta Engine\Extras\Redist\en-us\vc_redist.x64.exe
+   e inténtalo de nuevo.
+
+Si aparece "ADVERTENCIA: Problemas conocidos" sobre el controlador de la tarjeta
+gráfica, el juego funciona igualmente al pulsar "No". Se recomienda actualizar el
+controlador de la gráfica (en equipos con Intel UHD: versión 31 o posterior).
+
+
+REQUISITOS
+----------
+- Windows 10 u 11 de 64 bits.
+- 8 GB de RAM (probado con 16 GB; el juego usa menos de 1 GB).
+- Gráfica compatible con DirectX 11 o 12. Probado en una Intel UHD integrada:
+  unos 30-37 FPS con 1 o 2 jugadores de día y 22-30 FPS en combate con 2 jugadores
+  (calidad Media, ventana 1280x720).
+- Unos 500 MB de espacio en disco.
+
+
+CONTROLES
+---------
+                          Teclado y ratón       Mando
+Moverse                   W A S D               Stick izquierdo
+Mirar                     Ratón                 Stick derecho
+Correr                    Mayús izquierda       Pulsar stick izquierdo
+Agacharse                 Ctrl izquierdo        B / Círculo
+Saltar                    Espacio               A / Cruz
+Apuntar                   Clic derecho          Gatillo izquierdo
+Disparar                  Clic izquierdo        Gatillo derecho
+Recargar                  R                     X / Cuadrado
+Interactuar               E                     Y / Triángulo
+Cambiar de arma           Rueda o 1 2 3         LB / RB
+Usar objeto               F                     Cruceta arriba
+Elegir objeto             Q / Z                 Cruceta izq. / der.
+Dar objeto al compañero   G                     Cruceta abajo
+Pausa                     Esc                   Start / Options
+
+Multijugador local: el Jugador 1 usa teclado y ratón y los demás un mando cada uno
+(o todos con mando). Con 3 o 4 jugadores hacen falta mandos.
+
+
+OPCIONES
+--------
+En "Configuración": volumen, calidad gráfica (recomendada: Media), pantalla completa
+o ventana, sensibilidad, invertir cámara, ciclo de día y noche, lluvia, y
+"Optimizar pantalla dividida" (baja la resolución interna y los efectos con 2 o más
+jugadores para ganar fluidez).
+
+Las opciones se guardan en:
+  %LOCALAPPDATA%\ZombieSurvivalCusco\Saved\SaveGames
+
+
+CRÉDITOS Y LICENCIAS
+--------------------
+- Hecho con Unreal Engine 5.8 (Epic Games). Unreal(R) es una marca de Epic Games, Inc.
+  Este juego se distribuye bajo los términos del acuerdo de licencia de Unreal Engine.
+- Personajes y animaciones: maniquíes Manny y Quinn incluidos con Unreal Engine
+  (uso permitido en proyectos de Unreal Engine).
+- Ciudad, materiales, sonidos y música: creados para este proyecto.
+- Los personajes y la historia son ficticios.

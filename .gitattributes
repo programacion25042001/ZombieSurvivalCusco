@@ -1,0 +1,19 @@
+# Normalización de texto
+* text=auto
+*.cpp text eol=crlf
+*.h text eol=crlf
+*.cs text eol=crlf
+*.ini text eol=crlf
+*.uproject text eol=crlf
+*.md text eol=crlf
+
+# Recursos binarios de Unreal y modelos 3D (no se fusionan como texto)
+*.uasset binary
+*.umap binary
+*.blend binary
+*.fbx binary
+*.png binary
+*.jpg binary
+*.tga binary
+*.wav binary
+*.ogg binary
